@@ -1,0 +1,31 @@
+body{
+     background-color: aqua;
+      display: flex; 
+     height: 100vh;
+     align-items: center;
+      justify-content: center; 
+        background: linear-gradient(to right, cyan, blue);
+}
+#container{
+  background:#f5e6d3;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+  
+}
+button{
+     padding: 10px 20px;
+     margin: 5px;
+     font-size:20px;
+     cursor: pointer;
+}
+
+button:hover{
+   transform:scale(1.1);
+   transition:0.3s;
+}
+#count{
+   font-size:50px;
+   transition:0.3s;
+}
